@@ -12,6 +12,7 @@ Every kinds of commit
 
 Exemple:
 Feat(Login.js): Added Confirm Login Button
+
 Fix(addOne.js): Changed params in the function
 
 ### How to name my branch
