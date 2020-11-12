@@ -16,4 +16,5 @@ Fix(addOne.js): Changed params in the function
 
 ### How to name my branch
 
-There is no strict convention for your branch name, but try to describe the task you've done in that branch, and try to make new branch ofter as possible.
+There is no strict convention for your branch name, but try to describe the task you've done in that branch, and try to make new branch often
+ as possible.
